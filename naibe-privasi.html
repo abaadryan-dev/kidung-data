@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi NAIBE Smart Device Security</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:780px;margin:0 auto;padding:24px 18px 64px;line-height:1.6;color:#16233a;background:#fbfcfe}
+h1{font-size:1.7rem;margin-bottom:.2rem;color:#0f223f}h2{font-size:1.15rem;margin-top:2rem;color:#1f3f93}h3{font-size:1rem;margin:1.2rem 0 .3rem;color:#0f223f}
+p,li{font-size:1rem}small{color:#5e7089}a{color:#1f3f93}
+.box{background:#eef3fc;border-radius:12px;padding:12px 16px;margin:12px 0}
+</style>
+</head>
+<body>
+<h1>Kebijakan Privasi NAIBE Smart Device Security</h1>
+<small>Berlaku sejak 25 Desember 2026 · Aplikasi: NAIBE Smart Device Security (com.malole.naibe) · Pengembang: MALOLE TEAM (Jefri A. Helong)</small>
+
+<h2>Ringkasan</h2>
+<div class="box">
+<p>NAIBE adalah aplikasi keamanan HP: melacak HP yang hilang atau dicuri, mengunci HP dengan PIN, memotret orang yang salah memasukkan sandi, dan memperingatkan Anda tentang pesan, link, panggilan, dan aplikasi penipuan. Untuk itu NAIBE memakai data yang dijelaskan di bawah. NAIBE tidak menampilkan iklan, tidak menjual data, dan tidak memakai data Anda untuk iklan atau profil pemasaran.</p>
+</div>
+
+<h2>Data yang dikumpulkan dan untuk apa</h2>
+
+<h3>1. Akun</h3>
+<p>Nama, alamat email, dan nomor HP yang Anda isi saat mendaftar, atau nama dan email akun Google bila Anda masuk dengan Google. Dipakai untuk masuk, menghubungkan HP-HP Anda dalam satu akun, dan mengirim peringatan ke email Anda. Password akun diperiksa oleh Firebase Authentication dan tidak pernah disimpan oleh NAIBE.</p>
+
+<h3>2. Informasi perangkat</h3>
+<p>Merek, tipe, dan versi Android HP, ID perangkat yang dibuat NAIBE, level baterai, status pengisian daya, dan waktu terakhir aktif. Dipakai untuk menampilkan daftar dan status HP Anda di aplikasi dan di dashboard. NAIBE tidak membaca IMEI; IMEI hanya ada di laporan kehilangan bila Anda sendiri mengetiknya.</p>
+
+<h3>3. Lokasi, juga saat aplikasi ditutup</h3>
+<p>Lokasi persis (GPS) dan perkiraan dikirim ke akun Anda secara berkala, saat mode hilang aktif, saat Anda meminta lacak dari HP lain atau dashboard, dan saat terjadi peringatan. Lokasi juga dikumpulkan saat aplikasi ditutup atau tidak dipakai (izin lokasi "Izinkan sepanjang waktu"), karena HP yang dicuri biasanya tidak sedang membuka aplikasi. Riwayat lokasi hanya dapat dilihat oleh Anda, dan oleh keluarga hanya pada peringatan yang Anda pilih untuk dikirim kepada mereka.</p>
+
+<h3>4. Foto penyusup dari kamera depan</h3>
+<p>Bila PIN, pola, atau sandi layar kunci dimasukkan salah, sidik jari tidak cocok, ada yang mencoba mematikan HP saat terkunci, atau password akun salah di "Lupa PIN", NAIBE memotret dengan kamera depan secara otomatis. Foto disimpan bersama peringatan di akun Anda dan dikirim ke email dan Telegram Anda (serta keluarga bila Anda menyalakan pilihan itu), agar Anda dapat mengenali pelakunya. Kamera tidak dipakai untuk hal lain.</p>
+
+<h3>5. Layar kunci NAIBE dan data pemilik</h3>
+<p>Foto pemilik, nama, nomor HP, dan nomor keluarga yang Anda isi disimpan di HP dan ditampilkan di layar kunci NAIBE sebagai peringatan setelah sandi salah, serta di layar mode hilang, supaya penemu dapat menghubungi Anda. Foto pemilik tidak dikirim ke server. PIN dan pola NAIBE disimpan di HP dalam bentuk acak satu arah (hash PBKDF2), bukan teks aslinya.</p>
+
+<h3>6. Layanan Aksesibilitas</h3>
+<p>NAIBE memakai Aksesibilitas Android untuk: menutup panel atas saat HP terkunci dan selama mode hilang; meminta PIN NAIBE sebelum HP dimatikan atau dimulai ulang; menampilkan layar kunci dan peringatan NAIBE; meminta PIN sebelum aplikasi baru dipasang (bila Anda nyalakan); dan menunjukkan aplikasi yang memunculkan iklan sendiri di atas aplikasi lain. NAIBE hanya memeriksa nama aplikasi yang sedang tampil dan teks tombol di layar-layar tersebut. NAIBE tidak membaca ketikan, kata sandi, atau isi pesan, dan tidak merekam layar. Yang disimpan di akun hanya peringatan yang juga tampil di aplikasi, misalnya "ada yang mencoba mematikan HP" atau nama aplikasi yang memunculkan iklan. NAIBE meminta persetujuan Anda di dalam aplikasi sebelum Anda menyalakan izin ini.</p>
+
+<h3>7. Anti Penipuan: notifikasi, panggilan, aplikasi, dan berkas</h3>
+<ul>
+<li><b>Notifikasi:</b> dengan Akses notifikasi yang Anda nyalakan, NAIBE membaca notifikasi yang masuk (misalnya WhatsApp, SMS, dan email) untuk mengenali link dan pesan penipuan. Pemeriksaan dilakukan di HP. Pesan yang aman tidak disimpan dan tidak dikirim.</li>
+<li><b>Panggilan:</b> bila NAIBE Anda jadikan aplikasi ID penelepon dan spam, nomor yang menelepon diperiksa di HP dengan daftar dan aturan penipuan. NAIBE juga memeriksa pengalihan panggilan yang dapat dipakai untuk menyadap.</li>
+<li><b>Aplikasi:</b> daftar aplikasi terpasang diperiksa di HP untuk mengenali aplikasi berbahaya, penyadap, atau yang memakai izin berisiko. Daftar lengkap aplikasi Anda tidak dikirim ke server.</li>
+<li><b>Berkas:</b> izin akses semua berkas hanya dipakai untuk memeriksa berkas aplikasi (APK) di folder seperti Download dan WhatsApp sebelum Anda memasangnya. Isi berkas lain tidak dibaca dan tidak dikirim.</li>
+</ul>
+<p>Bila ditemukan sesuatu yang berbahaya, NAIBE menyimpan ringkasan temuan itu (jenis bahaya, judul, keterangan singkat, aplikasi asal, dan nomor atau nama pengirim) di akun Anda agar terlihat juga di dashboard. Temuan dikirim ke keluarga hanya bila Anda menyalakan pilihan itu.</p>
+
+<h3>8. Bluetooth untuk menemukan HP di sekitar</h3>
+<p>HP dengan NAIBE memancarkan kode Bluetooth acak yang tidak memuat nama, nomor, atau data pribadi. Bila HP Anda hilang, HP NAIBE lain yang mendengar kode itu mengirim lokasi perkiraan, kekuatan sinyal, dan waktu ke akun Anda. Tidak ada data tentang pemilik HP penemu yang disimpan. Bila Anda memilih menampilkan data pemilik saat HP hilang, nama dan nomor Anda dapat dibaca oleh pengguna NAIBE yang mendeteksi HP itu, supaya mereka bisa mengembalikannya.</p>
+
+<h3>9. Admin perangkat</h3>
+<p>Izin admin perangkat dipakai untuk mengetahui bahwa sandi layar kunci HP dimasukkan salah atau benar. NAIBE tidak dapat membaca sandi layar kunci Anda.</p>
+
+<h3>10. Peringatan lewat email dan Telegram</h3>
+<p>Peringatan (jenis kejadian, keterangan, waktu, lokasi, foto penyusup, dan nama HP) dikirim ke email akun Anda dan ke Telegram yang Anda hubungkan, melalui layanan pengirim milik pengembang NAIBE yang berjalan di Google Apps Script. Layanan ini hanya mau mengirim ke email akun yang terverifikasi. Email keluarga dan ID chat Telegram yang Anda tambahkan disimpan di layanan pengirim itu agar peringatan bisa sampai kepada mereka; email keluarga menerima pesan konfirmasi lebih dulu.</p>
+
+<h3>11. Laporan kehilangan</h3>
+<p>Laporan kehilangan (PDF) dibuat di HP dari data akun Anda: daftar peringatan, foto penyusup, jejak lokasi, dan IMEI yang Anda ketik sendiri. Laporan hanya dibagikan bila Anda sendiri mengirimnya, misalnya ke polisi atau operator seluler.</p>
+
+<h2>Di mana data disimpan</h2>
+<ul>
+<li><b>Google Firebase</b> (Firebase Authentication dan Cloud Firestore di wilayah Jakarta, Indonesia) untuk akun, perangkat, lokasi, peringatan, foto penyusup, perintah jarak jauh, dan temuan Anti Penipuan. Lihat <a href="https://firebase.google.com/support/privacy">Privasi dan keamanan Firebase</a>.</li>
+<li><b>Google Apps Script dan Gmail</b> untuk mengirim email peringatan, serta <b>Telegram</b> untuk pesan Telegram. Lihat <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a> dan <a href="https://telegram.org/privacy">Kebijakan Privasi Telegram</a>.</li>
+<li><b>HP Anda</b> untuk PIN dan pola (dalam bentuk hash), foto dan data pemilik, wallpaper layar kunci, serta catatan Anti Penipuan.</li>
+</ul>
+<p>Semua pengiriman data memakai sambungan terenkripsi (HTTPS/TLS). Aturan akses Firestore memastikan data sebuah akun hanya dapat dibaca dan diubah oleh pemilik akun itu.</p>
+
+<h2>Berbagi data</h2>
+<p>NAIBE tidak menjual atau menyewakan data. Data hanya dibagikan kepada: penyedia layanan di atas untuk menjalankan fitur; keluarga yang Anda tambahkan, untuk jenis peringatan yang Anda pilih; penemu HP, berupa nama dan nomor yang Anda pilih untuk ditampilkan; dan pihak berwenang bila diwajibkan oleh hukum yang berlaku.</p>
+
+<h2>Penyimpanan dan penghapusan</h2>
+<p>Data disimpan selama akun Anda aktif. Anda dapat menghapus HP dari akun, menghapus foto pemilik, dan mematikan izin apa pun di pengaturan Android kapan saja; fitur yang memakai izin itu akan berhenti. Untuk menghapus akun beserta semua datanya, buka tab <b>Akun</b> → <b>Hapus akun</b> di aplikasi, atau ikuti <a href="naibe-hapus-akun.html">halaman Hapus Akun NAIBE</a>. Permintaan lewat email diselesaikan paling lambat 30 hari.</p>
+
+<h2>Anak-anak</h2>
+<p>Akun NAIBE dibuat dan dikelola oleh orang dewasa. NAIBE tidak ditujukan untuk anak di bawah 13 tahun dan tidak dengan sengaja mengumpulkan data anak untuk tujuan lain. Bila orang tua memasang NAIBE di HP anak dengan akun orang tua, data HP itu masuk ke akun orang tua dan diatur oleh kebijakan ini.</p>
+
+<h2>Hak Anda</h2>
+<p>Anda berhak melihat, membetulkan, mengunduh, dan menghapus data Anda, serta menarik izin yang sudah diberikan. Sebagian besar dapat dilakukan langsung di aplikasi; untuk yang lain, hubungi kami.</p>
+
+<h2>Perubahan kebijakan</h2>
+<p>Bila kebijakan ini berubah, versi baru dipasang di halaman ini dengan tanggal berlaku yang baru. Perubahan penting diberitahukan di aplikasi.</p>
+
+<h2>Kontak</h2>
+<p>MALOLE TEAM — Jefri A. Helong<br>Email: <a href="mailto:jeffhelong@gmail.com?subject=Privasi%20NAIBE">jeffhelong@gmail.com</a></p>
+</body>
+</html>
