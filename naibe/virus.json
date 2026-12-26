@@ -1,0 +1,18 @@
+{
+ "format": 1,
+ "day": 20261226,
+ "rev": 2203,
+ "count": 194530,
+ "bin": {
+  "name": "virusdb.bin",
+  "size": 1556256,
+  "sha256": "fd87ecbd6ac92ea465147dff8fdf5d1c0862b01a1c03ccec9dd9d927ec54e57b"
+ },
+ "spy": {
+  "name": "spydb.txt",
+  "size": 46253,
+  "sha256": "6c26641938e11bd83236c2518ac64535090b0558dddb5e3a160a2c6dde1b566a"
+ },
+ "body": "63e432bbcd90c7a9d0b4c03642dd4c57fe7474f8fc7508f5025d555bfd42f817",
+ "sources": "abuse.ch, AlienVault (romainmarcoux/malicious-hash, MIT); Echap stalkerware-indicators (CC BY 4.0)"
+}
