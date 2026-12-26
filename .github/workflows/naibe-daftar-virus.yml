@@ -1,0 +1,30 @@
+name: NAIBE - perbarui daftar virus
+
+on:
+  schedule:
+    # Every Sunday 04:23 in Papua (WIT).
+    - cron: "23 19 * * 6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  perbarui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python naibe/buat_daftar_virus.py naibe
+      - name: Simpan bila ada yang baru
+        run: |
+          git add naibe/virus.json naibe/virusdb.bin naibe/spydb.txt
+          git diff --cached --quiet && { echo "Tidak ada perubahan"; exit 0; }
+          git config user.name "NAIBE daftar virus"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Daftar virus NAIBE $(date -u +%Y-%m-%d)"
+          git push
